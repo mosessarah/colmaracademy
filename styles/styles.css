@@ -14,7 +14,7 @@
 
 :root{
     --white: #fff;
-    --main-link-color: var(--white);
+    --main-link-color: #484848;
     --secondary-link-color: #3434c6;
 }
 
@@ -26,7 +26,7 @@ html {
 
 body {
     font-family: Arial, Helvetica, sans-serif;
-    background-color: #fff;
+    background-color: var(--white);
 }
 
 a {
@@ -140,7 +140,7 @@ header>div>h2 {
 header>div>a {
     display: block;
     background-color: #484848;
-    color: #fff;
+    color: var(--white);
     padding: 0.5rem 0;
     text-align: center;
 }
