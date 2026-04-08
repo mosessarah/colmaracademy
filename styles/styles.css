@@ -12,7 +12,7 @@
     /* outline: 1px dashed #ccc; */
 }
 
-:root{
+:root {
     --white: #fff;
     --main-link-color: #484848;
     --secondary-link-color: #3434c6;
@@ -53,7 +53,7 @@ nav {
     justify-content: space-between;
     /* justify-content is used along-side display:flex */
     height: 4rem;
-    background-color: var(--white)
+    background-color: var(--white);
 }
 
 nav ul {
@@ -93,7 +93,7 @@ nav>a>span {
 
 nav>a>span:first-of-type {
     font-weight: bold;
-    color: #484848;
+    color: var(--main-link-color);
 }
 
 nav>a>span:last-of-type {
@@ -103,6 +103,7 @@ nav>a>span:last-of-type {
 
 /* Set up navigation links' styles */
 /* TODO - create hover effects */
+
 
 /* Set up header area */
 header {
@@ -139,7 +140,7 @@ header>div>h2 {
 
 header>div>a {
     display: block;
-    background-color: #484848;
+    background-color: var(--main-link-color);
     color: var(--white);
     padding: 0.5rem 0;
     text-align: center;
@@ -177,7 +178,6 @@ header>div>a {
 .practice>.practice-text>p>span {
     display: block;
     margin: 2rem 0;
-
 }
 
 /* Set up Events section */
@@ -212,23 +212,137 @@ header>div>a {
 }
 
 .events .events-text p {
+    display: block;
     font-size: small;
     font-weight: lighter;
-    padding: 0.5rem 0;
+    padding-top: 0.5rem;
 }
 
 .events .events-text a {
+    display: block;
     font-size: small;
-    color: #3434c6;
-    padding: 0.5rem 0;
-   
+    color: var(--secondary-link-color);
+    padding-top: 0.5rem;
 }
 
 .events .events-block:last-child {
-    background-color: #fff
+    background-color: #d8d8d8;
+}
+
+/* Learning Section */
+.learning {
+    grid-column: full-start / full-end;
+    padding: 2rem 1.5rem;
+    background-color: #f9f9f9;
+}
+
+.learning h2 {
+    font-size: x-large;
+    margin-bottom: 2rem;
+    color: var(--main-link-color);
+    text-align: center;
+}
+
+.learning-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    /* fixed 3 columns */
+    gap: 2rem;
+}
+
+
+.learning-card {
+    background-color: var(--white);
+    border: 1px solid #e7e7e7;
+    border-radius: 5px;
+    padding: 1rem;
+    text-align: center;
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.learning-card img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 5px;
+    margin-bottom: 1rem;
+}
+
+.learning-card h3 {
+    font-size: large;
+    margin-bottom: 0.5rem;
+    color: var(--main-link-color);
+}
+
+.learning-card p {
+    font-size: small;
+    font-weight: lighter;
+    margin-bottom: 1rem;
+}
+
+.learning-card a {
+    display: inline-block;
+    background-color: var(--main-link-color);
+    color: var(--white);
+    padding: 0.5rem 1rem;
+    border-radius: 3px;
+    text-decoration: none;
+    transition: background-color 0.3s ease;
+}
+
+/* Hover effects */
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.learning-card a:hover {
+    background-color: var(--secondary-link-color);
+}
+
+/* Hover effects */
+.learning-card:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+}
+
+.learning-card a:hover {
+    background-color: var(--secondary-link-color);
+}
+
+
+/* Set up footer section */
+footer {
+    grid-column: full-start/full-end;
+    display: flex;
+    justify-content: space-between;
+    padding: 1rem 1.5rem 5rem;
+    /* top, left & right, bottom */
+    border: 1px solid #e7e7e7;
+    font-size: x-small;
+    color: var(--main-link-color);
+}
+
+footer ul {
+    display: flex;
+    list-style: none;
+}
+
+footer ul li {
+    margin-right: 0.5rem;
+}
+
+/* TODO setting the hover effect for terms and privacy */
+
+/* Hide nav-mobile */
+#nav-mobile {
+    display: none;
+}
+
 
 /* Hide events mobile */
-
+.events>.events-block>.events-img-mobile {
+    display: none;
+}
 
 
 /** ********************** **/
@@ -237,34 +351,102 @@ header>div>a {
 
 /* TODO */
 
-/* Set up footer */
-footer {
-    grid: full flex-start/full end;
-    display: flex;
-    justify-content: space-evenly;
-    padding: 1rem 1.5rem;
-    border: 1px solid #e7e7e7;
-    font-size: x-small;
-    color: #484848;
-
-}
-
-footer ul{
-    display:flex;
-    list-style: none;
-}
-
-footer ul li{
-    margin-right: 0.5rem;
-}
-
-/* TODO setting the hover effect for term and privacy */
-
 /** Start of Mobile Section **/
 /** *********************** **/
 
 /* if the width of screen is 640px and below (aka 40rem x 16px) */
-@media screen and (max-width: 40rem) {}
+@media screen and (max-width: 40rem) {
+
+    /* hide the desktop navigation */
+    nav,
+    .practice,
+    .events>.events-block>.events-img-desktop {
+        display: none;
+    }
+
+    .events>.events-block>.events-img-mobile {
+        display: block;
+    }
+
+    /* display the mobile navigation */
+    #nav-mobile {
+        grid-column: full-start/full-end;
+        display: flex;
+        height: 4rem;
+        justify-content: space-around;
+        align-items: center;
+    }
+
+    /* header area (hero hero section */
+    header {
+        display: grid;
+        grid-column: full-start/full-end;
+    }
+
+    .imgcontainer {
+        padding: 0;
+    }
+
+    header>div {
+        display: block;
+        width: auto;
+        height: auto;
+        padding: 2rem 1rem;
+    }
+
+    header>div>h1 {
+        padding-bottom: 2rem;
+    }
+
+    header>div>h2 {
+        padding-bottom: 1.5rem;
+    }
+
+    /* events area */
+    .events {
+        display: grid;
+        grid-column: full-start/full-end;
+    }
+
+    .events>.events-block {
+        display: flex;
+        flex-direction: column;
+        border: none;
+    }
+
+    .events>.events-block:nth-child(2),
+    .events>.events-block:last-child {
+        padding-top: 3rem;
+    }
+
+    .events>.events-block:last-child {
+        background-color: var(--white);
+    }
+
+    .events>.events-block>.events-text {
+        display: flex;
+        flex-direction: column;
+        width: 100%;
+    }
+
+    .events>.events-block>.events-text>h3 {
+        padding-top: 1.5rem;
+    }
+
+    footer {
+        font-size: small;
+        padding-top: 1.5rem;
+    }
+
+    footer ul {
+        display: none;
+    }
+
+    footer p {
+        padding: 1rem 0;
+    }
+
+}
 
 /* *********************** */
 /** End of Mobile Section **/
