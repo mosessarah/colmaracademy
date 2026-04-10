@@ -1,182 +1,315 @@
-<!doctype html>
+<!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <!-- The meta tag sets the page's viewport to be mobile-friendly -->
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
 
-    <title>Colmar Academy</title>
-    <!-- Incorporate external css styles here -->
-    <link rel="stylesheet" href="./styles/styles.css" />
-  </head>
-  <body class="container">
-    <!-- 1. Start of Navbar -->
-    <nav>
-      <a href="#">
-        <img
-          class="logo"
-          src="./assets/images/ic-logo.svg"
-          alt="Colmar Academy Logo"
-        />
-        <span>Colmar</span>
-        <span>Academy</span>
-      </a>
-      <ul>
-        <li><a href="#">On campus</a></li>
-        <li><a href="#">Online</a></li>
-        <li><a href="#">For companies</a></li>
-        <li><a href="#">Sign in</a></li>
-      </ul>
-    </nav>
-    <!-- End of Navbar -->
+<head>
+  <meta charset="UTF-8">
+  <!-- The meta tag sets the page's viewport to be mobile-friendly -->
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Colmar Academy</title>
+  <link rel="stylesheet" href="./styles/styles.css">
+</head>
 
-    <!-- 1.1. Start of Mobile Navbar -->
-    
-    <!-- Mobile Navbar -->
-    <nav id="nav-mobile">
-        <a href="#"><img src="./assets/images/ic-logo.svg" alt="Colmar Academy Logo"></a>
-        <a href="#"><img src="./assets/images/ic-on-campus.svg" alt="On Campus Icon"></a>
-        <a href="#"><img src="./assets/images/ic-online.svg" alt="Online Icon"></a>
-        <a href="#"><img src="./assets/images/ic-login.svg" alt="Login Icon"></a>
-    </nav>
-    <!-- End of my Mobile Navbar -->
+<body class="container">
 
-    <!-- 2.  Start of header -->
-    <header class="imgcontainer">
-      <img src="./assets/images/banner.jpg" alt="" />
-    </header>
+  <!-- 1. Start of Navbar for desktop -->
+  <nav class="desktop-nav">
+    <a href="#">
+      <img class="logo" src="./assets/images/ic-logo.svg" alt="Colmar Academy Logo">
+      <span class="logo-name logo-name-bold">Colmar</span>
+      <span class="logo-name logo-name-thin">Academy</span>
+    </a>
 
-    <header>
-      <div>
-        <h1>Learn something new everyday</h1>
-        <h2>Lorem ipsum, dolor sit amet consectetur adipisicing elit.</h2>
-        <a href="#">Start here</a>
-      </div>
-    </header>
-    <!-- End of header -->
+    <ul class="nav-list">
+      <li class="nav-item"><a href="" class="nav-link">On campus</a></li>
+      <li class="nav-item"><a href="" class="nav-link">Online</a></li>
+      <li class="nav-item"><a href="" class="nav-link">For companies</a></li>
+      <li class="nav-item"><a href="" class="nav-link">Sign in</a></li>
+    </ul>
 
-    <!-- TODO -->
-    <!-- 3. Start of practice -->
-    <section class="practice">
-      <div class="imgcontainer">
-        <!-- TODO practice image -->
-        <img src="./assets/images/information-main.jpg" alt="" />
-      </div>
-      <div class="practice-text">
-        <!-- TODO subheader and copywriting text -->
-        <h1>It doesn't hurt to keep practicing</h1>
-        <p>Lorem ipsum dolor sit amet consectetur adipisicing elit. Animi nobis recusandae cumque dolorem tempora vitae alias atque quaerat tempore rem, repellat et exercitationem at aperiam quo laudantium ducimus. Nobis dolorem distinctio a vero itaque, culpa tempora dignissimos illum vitae hic similique? Impedit eaque explicabo reprehenderit doloremque dolore vel earum molestiae. <span>Emanuel, Sr Strategist at Hiring.com</span></p>
-      </div>
-    </section>
-    <!-- End of practice -->
+  </nav>
+  <!-- End of Navbar for desktop -->
 
-    <!-- TODO -->
-    <!-- 3.1. Start of events -->
-    <section class="events">
-        <!-- Event Block 1 -->
-        <div class="events-block">
-            <img class="events-img-desktop" src="./assets/images/information-orientation.jpg" alt="">
-            <img class="events-img-mobile" src="./assets/images/information-orientation-mobile.jpg" alt="">
-            <div class="events-text">
-                <h3>Orientation Date</h3>
-                <p>Tue 10/11 &amp; Wed 10/12: 8am - 3pm</p>
-                <a href="#">Read more</a>
-            </div>
-        </div>
-        <!-- Event Block 2 -->
-        <div class="events-block">
-            <img class="events-img-desktop" src="./assets/images/information-campus.jpg" alt="">
-            <img class="events-img-mobile" src="./assets/images/information-campus-mobile.jpg" alt="">
-            <div class="events-text">
-                <h3>Our campus</h3>
-                <p>Find which campus is close to you</p>
-                <a href="#">Read more</a>
-            </div>
-        </div>
-        <!-- Event Block 3 -->
-        <div class="events-block">
-            <img class="events-img-desktop" src="./assets/images/information-guest-lecture.jpg" alt="">
-            <img class="events-img-mobile" src="./assets/images/information-guest-lecture-mobile.jpg" alt="">
-            <div class="events-text">
-                <h3>Our guest lecture</h3>
-                <p>Join a keynote with Oliver Sack about music and medical treatment</p>
-                <a href="#">Read more</a>
-            </div>
-        </div>
-    </section>
 
-    <!-- End of events -->
+  <!-- 1.1 Start of Navbar for mobile -->
+  <nav class="mobile-nav">
+    <a href="#" class=""><img src="./assets/images/ic-logo.svg" alt="Colmar Academy" class=""></a>
+    <a href="#" class=""><img src="./assets/images/ic-on-campus.svg" alt="On Campus" class=""></a>
+    <a href="#" class=""><img src="./assets/images/ic-online.svg" alt="Online" class=""></a>
+    <a href="#" class=""><img src="./assets/images/ic-login.svg" alt="Login" class=""></a>
+  </nav>
+  <!-- End of Navbar for mobile -->
 
-    <!-- TODO (TO COMPLETE INDIVIDUALLY) -->
-    <!-- 4. Start of learning -->
-<section class="learning">
-  <h2>Start Learning</h2>
-  <div class="learning-grid">
-    <!-- Card 1 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-software.jpg" alt="Software Engineering">
-      <h3>Software Engineering</h3>
-      <p>Learn to build modern applications and systems.</p>
-      <a href="#">Explore</a>
+
+  <!-- 2. Start of header -->
+
+  <header class="header-picture">
+    <img src="./assets/images/banner.jpg" alt="Learn something new banner">
+  </header>
+  <header class="header-content">
+    <div>
+      <h1>Learn something new everyday</h1>
+      <h2>Lorem ipsum dolor sit amet consectetur, adipisicing elit.</h2>
+      <a href="#">Start here</a>
     </div>
-    <!-- Card 2 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-design.jpg" alt="Design">
-      <h3>Design</h3>
-      <p>Master visual communication and UX principles.</p>
-      <a href="#">Explore</a>
+  </header>
+
+  <!-- End of header -->
+
+
+  <!-- 3. Start of practice -->
+
+  <section class="practice">
+    <img src="./assets/images/information-main.jpg" alt="Start practicing banner">
+    <h3>It doesn't hurt to keep practicing</h3>
+    <p>Lorem ipsum dolor sit amet consectetur, adipisicing elit. Delectus consequatur accusantium, nostrum, assumenda
+      deserunt atque reprehenderit aliquam, iusto minima laudantium voluptatibus. Minima illum pariatur fugiat nostrum
+      deserunt eligendi nihil dicta!</p>
+    <p class="quote-name">Emanuel, Sr Strategist at Hiring.com</p>
+  </section>
+  <section class="events">
+    <div class="event-block">
+      <img src="./assets/images/information-orientation.jpg" alt="Orientation picture">
+      <div class="event-block-content">
+        <h4>Orientation date</h4>
+        <p>Tue 10/11 & Wed 10/12: 8am-3pm</p>
+        <a href="">Read more</a>
+      </div>
     </div>
-    <!-- Card 3 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-data.jpg" alt="Data">
-      <h3>Data</h3>
-      <p>Analyze and interpret complex datasets.</p>
-      <a href="#">Explore</a>
+    <div class="event-block">
+      <img src="./assets/images/information-campus.jpg" alt="Campus picture">
+      <div class="event-block-content">
+        <h4>Our campus</h4>
+        <p>Find which campus is close by you</p>
+        <a href="">Read more</a>
+      </div>
     </div>
-    <!-- Card 4 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-computer-art.jpg" alt="Computer">
-      <h3>Computer</h3>
-      <p>Analyze and interpret complex datasets.</p>
-      <a href="#">Explore</a>
-  </div>
-      <!-- Card 5 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-business.jpg" alt="Business">
-      <h3>Business</h3>
-      <p>Analyze and interpret complex datasets.</p>
-      <a href="#">Explore</a>
-  </div>
-      <!-- Card 6 -->
-    <div class="learning-card">
-      <img src="./assets/images/course-marketing.jpg" alt="Marketing">
-      <h3>Marketing</h3>
-      <p>Analyze and interpret complex datasets.</p>
-      <a href="#">Explore</a>
-  </div>
-</section>
-<!-- End of learning -->
+    <div class="event-block">
+      <img src="./assets/images/information-guest-lecture.jpg" alt="Guest lecture picture">
+      <div class="event-block-content">
+        <h4>Our guest lecture</h4>
+        <p>Join a keynote with Oliver Sack about music in medical treatment</p>
+        <a href="">Read more</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- End of practice -->
+
+  <!--3.1 Start of events mobile  -->
+  <section class="events-mobile">
+    <div class="event-block">
+      <img src="./assets/images/information-orientation-mobile.jpg" alt="Orientation picture mobile">
+      <div class="event-block-content">
+        <h4>Orientation date</h4>
+        <p>Tue 10/11 & Wed 10/12: 8am-3pm</p>
+        <a href="">Read more</a>
+      </div>
+    </div>
+    <div class="event-block">
+      <img src="./assets/images/information-campus-mobile.jpg" alt="Campus picture mobile">
+      <div class="event-block-content">
+        <h4>Our Campus</h4>
+        <p>Find which campus is close by you</p>
+        <a href="">Read more</a>
+      </div>
+    </div>
+    <div class="event-block">
+      <img src="./assets/images/information-guest-lecture-mobile.jpg" alt="Guest lecture picture mobile">
+      <div class="event-block-content">
+        <h4>Special guest lecture</h4>
+        <p>Join a keynote with Oliver Sack about music in medical treatment</p>
+        <a href="">Read more</a>
+      </div>
+    </div>
+  </section>
+  <!-- End of events mobile -->
+
+  <!-- 4. Start of learning -->
+
+  <section class="start-learning">
+    <div class="start-learning-header">
+      <h3>Start learning</h3>
+    </div>
+    <div class="course-content">
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-software.jpg" alt="Software Engineering">
+        <div>
+          <h2>Software engineering</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">Web Development, Mobile Development, IOT, APIs</p>
+        </div>
+      </div>
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-computer-art.jpg" alt="Computer art">
+        <div>
+          <h2>Computer art</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">Imaging & Design, Web Design, Motion Graphics
+          </p>
+        </div>
+      </div>
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-design.jpg" alt="Design">
+        <div>
+          <h2>Design</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">User Experience Design, User Research, Visual Design</p>
+        </div>
+      </div>
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-data.jpg" alt="Data">
+        <div>
+          <h2>Data</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">Data Science, Big Data, SQL, Data Visualization</p>
+        </div>
+      </div>
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-business.jpg" alt="Busines">
+        <div>
+          <h2>Business</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">Product Development, Business Development, Startup</p>
+        </div>
+      </div>
+      <div class="course-module">
+        <img class="course-image" src="./assets/images/course-marketing.jpg" alt="Marketing">
+        <div>
+          <h2>Marketing</h2>
+        </div>
+        <div>
+          <p class="course-label">COURSES</p>
+        </div>
+        <div>
+          <p class="course-detail">Analytics, Content Marketing, Mobile Marketing</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- End of learning -->
+
+  <!-- Start of learning for mobile  -->
+  <section class="mobile-start-learning">
+    <div class="mobile-start-learning-header">
+      <h3>Start learning</h3>
+    </div>
+    <div class="mobile-course-content">
+      <div class="mobile-course-module">
+        <p>Software engineering</p>
+      </div>
+      <div class="mobile-course-module">
+        <p>Computer art</p>
+      </div>
+      <div class="mobile-course-module">
+        <p>Design</p>
+      </div>
+      <div class="mobile-course-module">
+        <p>Data</p>
+      </div>
+      <div class="mobile-course-module">
+        <p>Business</p>
+      </div>
+      <div class="mobile-course-module">
+        <p>Marketing</p>
+      </div>
+      <hr>
+    </div>
+  </section>
+  <!-- End of learning for mobile -->
 
 
-    <!-- End of learning -->
+  <!-- 5. Start of thesis -->
 
-    <!-- TODO (TO COMPLETE INDIVIDUALLY) -->
-    <!-- 5. Star of thesis -->
+  <section class="thesis">
+    <div class="thesis-header">
+      <h3>Thesis exhibit</h3>
+    </div>
+    <div class="thesis-content">
+      <div class="thesis-video">
+        <div>
+          <video width="100%" height="auto" controls>
+            <source src="./assets/videos/thesis.mp4" type="video/mp4">
+          </video>
+        </div>
+        <div>
+          <h4>Reimagine urban</h4>
+          <p>Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laudantium nulla alias vero suscipit est,
+            blanditiis porro. Eius, ratione iste quae nam, corrupti quis praesentium dicta, repudiandae iusto harum unde
+            nisi.</p>
+        </div>
+      </div>
+      <div class="thesis-article">
+        <div class="thesis-news">
+          <div>
+            <img src="./assets/images/thesis-fisma.jpg" alt="Fisma">
+          </div>
+          <div class="thesis-info">
+            <h4>Fisma: Design and Protoype</h4>
+            <p>Designer showcase of new prototype product</p>
+          </div>
+        </div>
+        <div class="thesis-news-1">
+          <div>
+            <img src="./assets/images/thesis-now-and-then.jpg" alt="Now and then">
+          </div>
+          <div class="thesis-info">
+            <h4>Now and then</h4>
+            <p>Research study about New York</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
 
-    <!-- End of thesis -->
+  <!-- End of thesis -->
 
-    <!-- TODO -->
-    <!-- 6. Start of footer -->
-    <footer>
-        <p>
-            &copy; 2026 Colmar Academy. All rights reserved.
-        </p>
-        <ul>
-            <li><a href="#">Terms</a></li>
-            <li><a href="#">Privacy</a></li>
-        </ul>
-    </footer>
-    <!-- End of footer -->
-  </body>
+  <!-- Start of thesis for mobile  -->
+  <section class="mobile-thesis">
+    <div class="mobile-thesis-header">
+      <h3>Thesis exhibits</h3>
+    </div>
+    <div class="mobile-thesis-content">
+      <div class="mobile-thesis-video">
+        <video width="100%" height="auto" controls>
+          <source src="./assets/videos/thesis.mp4" type="video/mp4">
+        </video>
+      </div>
+    </div>
+  </section>
+  <!-- End of thesis for mobile -->
+
+
+  <!-- 6. Start of footer -->
+  <footer>
+    <p>&copy;2024 Colmar Academy. All rights reserved.</p>
+    <ul>
+      <li><a href="#">Terms</a></li>
+      <li><a href="#">Privacy</a></li>
+    </ul>
+  </footer>
+  <!-- End of footer -->
+
+</body>
+
 </html>
- 
